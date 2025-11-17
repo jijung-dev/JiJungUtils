@@ -1,0 +1,13 @@
+{
+    "name": "com.jijung.utils",
+    "version": "0.1",
+    "displayName": "JiJung Utils",
+    "description": "A package holds a bunch of utilities",
+    "unity": "2021.3",
+    "author": {
+        "name": "Ji Jung"
+    },
+    "dependencies": {
+        "com.unity.inputsystem": "1.16.0"
+    }
+}
